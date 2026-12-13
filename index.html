@@ -1,0 +1,2732 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIŪMI × Coral Ambassadors — Официальная партнёрская программа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS — LIŪMI WATER INTELLIGENCE™ LUXURY PALETTE
+       ========================================================================== */
+    :root {
+      --abyss-0: #020512;
+      --abyss-1: #050C26;
+      --cobalt-deep: #09195A;
+      --cobalt-mid: #1438B8;
+      --sapphire-glow: #2962FF;
+      --ice-cyan: #7BC4FF;
+      --ice-light: #C8E6FF;
+      --ice-white: #F0F6FF;
+      --chrome-grad: linear-gradient(135deg, #FFFFFF 0%, #B8CDE8 45%, #7594C2 55%, #EAF3FF 100%);
+      --mint-accent: #19E2B6;
+      --mint-soft: rgba(25, 226, 182, 0.14);
+      --mint-border: rgba(25, 226, 182, 0.36);
+
+      --glass-bg: rgba(10, 24, 72, 0.52);
+      --glass-bg-strong: rgba(8, 20, 62, 0.76);
+      --glass-border: rgba(130, 185, 255, 0.18);
+      --glass-border-hover: rgba(123, 196, 255, 0.42);
+      --glass-sheen: linear-gradient(180deg, rgba(200, 230, 255, 0.11) 0%, rgba(200, 230, 255, 0) 42%);
+
+      --text-main: #F0F6FF;
+      --text-soft: #B9D0F0;
+      --text-muted: #7F9AC5;
+
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --radius-pill: 999px;
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --transition: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ==========================================================================
+       RESET & BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--abyss-0);
+      background-image:
+        radial-gradient(ellipse 85% 45% at 50% 0%, rgba(20, 56, 184, 0.28) 0%, rgba(2, 5, 18, 0) 70%),
+        linear-gradient(180deg, var(--abyss-0) 0%, var(--abyss-1) 50%, var(--abyss-0) 100%);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+    }
+
+    a {
+      color: var(--ice-cyan);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    a:hover {
+      color: var(--ice-white);
+    }
+
+    button, input {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      position: relative;
+      padding: 96px 0;
+      z-index: 2;
+    }
+
+    .section-head {
+      max-width: 780px;
+      margin: 0 auto 48px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(20, 56, 184, 0.28);
+      border: 1px solid rgba(123, 196, 255, 0.3);
+      color: var(--ice-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-mint {
+      background: var(--mint-soft);
+      border-color: var(--mint-border);
+      color: var(--mint-accent);
+    }
+
+    .section-title {
+      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+      color: var(--ice-white);
+      margin-bottom: 16px;
+    }
+
+    .chrome-text {
+      background: var(--chrome-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-soft);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Glass Card */
+    .glass-card {
+      position: relative;
+      background: var(--glass-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      overflow: hidden;
+      transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+
+    .glass-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--glass-sheen);
+      pointer-events: none;
+    }
+
+    .glass-card:hover {
+      border-color: var(--glass-border-hover);
+      box-shadow: 0 20px 48px rgba(4, 14, 52, 0.55);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 13px 28px;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all var(--transition);
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .btn-luminous {
+      background: linear-gradient(135deg, #2962FF 0%, #1438B8 55%, #09195A 100%);
+      color: #FFFFFF;
+      border-color: rgba(160, 212, 255, 0.45);
+      box-shadow: 0 10px 30px rgba(41, 98, 255, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-luminous:hover {
+      transform: translateY(-2px);
+      color: #FFFFFF;
+      box-shadow: 0 14px 38px rgba(41, 98, 255, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    }
+
+    .btn-mint {
+      background: linear-gradient(135deg, #19E2B6 0%, #0DBB96 100%);
+      color: #031A16;
+      box-shadow: 0 10px 28px rgba(25, 226, 182, 0.3);
+    }
+
+    .btn-mint:hover {
+      transform: translateY(-2px);
+      color: #031A16;
+      box-shadow: 0 14px 36px rgba(25, 226, 182, 0.48);
+    }
+
+    .btn-glass {
+      background: rgba(12, 30, 88, 0.56);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--ice-white);
+      border-color: rgba(130, 185, 255, 0.34);
+    }
+
+    .btn-glass:hover {
+      background: rgba(20, 56, 184, 0.45);
+      border-color: var(--ice-cyan);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Wave Dividers */
+    .wave-divider {
+      position: relative;
+      width: 100%;
+      height: 76px;
+      overflow: hidden;
+      line-height: 0;
+      pointer-events: none;
+      margin-top: -1px;
+    }
+
+    .wave-divider svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* ==========================================================================
+       STICKY NAVBAR
+       ========================================================================== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(2, 5, 18, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(123, 196, 255, 0.14);
+      transition: background var(--transition);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 72px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+      color: #FFFFFF;
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      background: var(--chrome-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .brand-collab {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ice-cyan);
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-soft);
+    }
+
+    .nav-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(9, 25, 90, 0.65);
+      border: 1px solid rgba(123, 196, 255, 0.3);
+      border-radius: var(--radius-pill);
+      padding: 3px;
+    }
+
+    .lang-btn {
+      min-width: 40px;
+      min-height: 34px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: transparent;
+      color: var(--text-soft);
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--chrome-grad);
+      color: #030A22;
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(9, 25, 90, 0.65);
+      border: 1px solid rgba(123, 196, 255, 0.3);
+      color: #FFFFFF;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px 20px 20px;
+      background: rgba(4, 10, 32, 0.97);
+      border-bottom: 1px solid var(--glass-border);
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      color: var(--ice-white);
+      font-weight: 600;
+    }
+
+    .mobile-drawer a:hover {
+      background: rgba(41, 98, 255, 0.2);
+    }
+
+    /* ==========================================================================
+       SECTION 1: CINEMATIC FULL-BLEED VIDEO HERO
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 112px 0 84px;
+      overflow: hidden;
+      background: radial-gradient(ellipse 90% 65% at 50% 35%, #0F2D94 0%, #050D2D 55%, #020512 100%);
+    }
+
+    #heroRippleCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      opacity: 0.65;
+      pointer-events: none;
+    }
+
+    .hero-video-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-video-bg iframe {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100vw;
+      height: 56.25vw;
+      min-height: 100vh;
+      min-width: 177.78vh;
+      transform: translate(-50%, -50%) scale(1.06);
+      border: 0;
+      pointer-events: none;
+      opacity: 0.72;
+    }
+
+    .hero-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background:
+        radial-gradient(circle at 20% 25%, rgba(41, 98, 255, 0.22) 0%, transparent 50%),
+        linear-gradient(180deg, rgba(2, 5, 18, 0.76) 0%, rgba(5, 12, 38, 0.62) 48%, rgba(2, 5, 18, 0.96) 100%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero-title {
+      font-size: clamp(2.35rem, 5.2vw, 4.15rem);
+      font-weight: 500;
+      color: #FFFFFF;
+      margin-bottom: 22px;
+      text-shadow: 0 8px 34px rgba(2, 5, 18, 0.85);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.02rem, 1.8vw, 1.2rem);
+      color: var(--ice-light);
+      max-width: 740px;
+      margin: 0 auto 30px;
+      text-shadow: 0 4px 20px rgba(2, 5, 18, 0.85);
+    }
+
+    .hero-kpis {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .hero-kpi-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: rgba(6, 18, 56, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--mint-border);
+      color: #FFFFFF;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .hero-kpi-pill .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--mint-accent);
+      box-shadow: 0 0 10px var(--mint-accent);
+      flex-shrink: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    /* ==========================================================================
+       SECTION 2: DUAL AUDIENCE SWITCHER & COMPARISON
+       ========================================================================== */
+    .segmented-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 34px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      padding: 6px;
+      border-radius: var(--radius-pill);
+      background: rgba(8, 20, 62, 0.78);
+      border: 1px solid var(--glass-border);
+    }
+
+    .seg-tab {
+      min-height: 46px;
+      padding: 10px 24px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: transparent;
+      color: var(--text-soft);
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .seg-tab.active {
+      background: linear-gradient(135deg, #2962FF 0%, #1438B8 100%);
+      color: #FFFFFF;
+      box-shadow: 0 6px 20px rgba(41, 98, 255, 0.42);
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .compare-table th,
+    .compare-table td {
+      padding: 18px 20px;
+      text-align: left;
+      border-bottom: 1px solid rgba(130, 185, 255, 0.14);
+      vertical-align: top;
+    }
+
+    .compare-table th {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--ice-white);
+      background: rgba(14, 34, 102, 0.42);
+    }
+
+    .compare-table th.col-win {
+      color: var(--mint-accent);
+      background: rgba(25, 226, 182, 0.08);
+    }
+
+    .compare-table td.col-metric {
+      font-weight: 700;
+      color: var(--ice-light);
+      width: 28%;
+    }
+
+    .compare-table td.col-old {
+      color: var(--text-muted);
+      width: 34%;
+    }
+
+    .compare-table td.col-win {
+      color: #FFFFFF;
+      font-weight: 600;
+      background: rgba(25, 226, 182, 0.05);
+      width: 38%;
+    }
+
+    .compare-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* ==========================================================================
+       SECTION 3: WATER INTELLIGENCE™ & H³ SYSTEM
+       ========================================================================== */
+    .h3-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+      color: var(--ice-light);
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 38px;
+      line-height: 1.38;
+    }
+
+    .h3-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .h3-tab-btn {
+      padding: 20px;
+      border-radius: var(--radius-md);
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      color: var(--text-soft);
+      text-align: left;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .h3-tab-btn .h-code {
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--ice-cyan);
+      margin-bottom: 4px;
+    }
+
+    .h3-tab-btn .h-name {
+      display: block;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #FFFFFF;
+    }
+
+    .h3-tab-btn.active {
+      background: linear-gradient(155deg, rgba(41, 98, 255, 0.34) 0%, rgba(9, 25, 90, 0.78) 100%);
+      border-color: var(--ice-cyan);
+      box-shadow: 0 12px 32px rgba(41, 98, 255, 0.28);
+    }
+
+    .h3-detail {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .h3-actives {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 14px;
+    }
+
+    .active-pill {
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(123, 196, 255, 0.12);
+      border: 1px solid rgba(123, 196, 255, 0.28);
+      color: var(--ice-white);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .clean-callout {
+      margin-top: 26px;
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(90deg, rgba(20, 56, 184, 0.35) 0%, rgba(123, 196, 255, 0.12) 100%);
+      border: 1px solid rgba(123, 196, 255, 0.32);
+      text-align: center;
+      font-weight: 700;
+      color: var(--ice-white);
+    }
+
+    /* ==========================================================================
+       SECTION 4: LIŪMI COLLECTION (STUDIO BOTTLE VISUALS)
+       ========================================================================== */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: 9px 20px;
+      border-radius: var(--radius-pill);
+      background: rgba(8, 20, 62, 0.65);
+      border: 1px solid var(--glass-border);
+      color: var(--text-soft);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: linear-gradient(135deg, #2962FF 0%, #1438B8 100%);
+      border-color: var(--ice-cyan);
+      color: #FFFFFF;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .product-card {
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+    }
+
+    .bottle-stage {
+      position: relative;
+      height: 280px;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(41, 98, 255, 0.42) 0%, rgba(9, 25, 90, 0.65) 45%, rgba(2, 5, 18, 0.96) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--glass-border);
+    }
+
+    .bottle-stage::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 54px;
+      background: linear-gradient(180deg, rgba(2, 5, 18, 0) 0%, rgba(2, 5, 18, 0.85) 100%);
+      pointer-events: none;
+    }
+
+    .bottle-svg {
+      width: 170px;
+      height: 245px;
+      filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.72));
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 1;
+    }
+
+    .product-card:hover .bottle-svg {
+      transform: translateY(-6px) scale(1.03);
+    }
+
+    .step-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 2;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(2, 5, 18, 0.72);
+      border: 1px solid rgba(123, 196, 255, 0.32);
+      color: var(--ice-light);
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .hit-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 2;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--mint-soft);
+      border: 1px solid var(--mint-border);
+      color: var(--mint-accent);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .product-info {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      gap: 10px;
+    }
+
+    .product-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .product-title {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    .product-actives {
+      font-size: 0.9rem;
+      color: var(--text-soft);
+      flex-grow: 1;
+    }
+
+    .product-skin {
+      font-size: 0.82rem;
+      color: var(--ice-cyan);
+      font-weight: 600;
+    }
+
+    .product-price {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid rgba(130, 185, 255, 0.14);
+    }
+
+    .price-club {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--mint-accent);
+    }
+
+    .price-retail {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+
+    .sets-bar {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .set-pill-card {
+      background: rgba(10, 24, 72, 0.6);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+      text-align: center;
+    }
+
+    .set-pill-card h4 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .set-pill-card .set-price {
+      font-weight: 800;
+      color: var(--mint-accent);
+      font-size: 1.05rem;
+    }
+
+    /* ==========================================================================
+       SECTION 5: PUBMED SCIENTIFIC RESEARCH
+       ========================================================================== */
+    .science-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .science-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .mol-badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(41, 98, 255, 0.22);
+      border: 1px solid rgba(123, 196, 255, 0.35);
+      color: var(--ice-light);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .science-card h3 {
+      font-size: 1.48rem;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .science-card p {
+      font-size: 0.94rem;
+      color: var(--text-soft);
+    }
+
+    .science-meta {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .pubmed-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* ==========================================================================
+       SECTION 6: VIDEO SHOWCASE & TRUST STRIP
+       ========================================================================== */
+    .video-bezel {
+      max-width: 920px;
+      margin: 0 auto 32px;
+      padding: 12px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(123, 196, 255, 0.25) 0%, rgba(10, 24, 72, 0.6) 100%);
+      border: 1px solid rgba(123, 196, 255, 0.35);
+      box-shadow: 0 24px 60px rgba(2, 5, 18, 0.75);
+    }
+
+    .video-ratio {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: #020512;
+    }
+
+    .video-ratio iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .trust-item {
+      text-align: center;
+      padding: 22px 16px;
+    }
+
+    .trust-num {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--ice-white);
+      margin-bottom: 6px;
+    }
+
+    .trust-label {
+      font-size: 0.86rem;
+      color: var(--text-soft);
+    }
+
+    /* ==========================================================================
+       SECTION 7: INTERACTIVE FINANCIAL CALCULATOR
+       ========================================================================== */
+    .promo-timeline {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .timeline-step {
+      padding: 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(8, 20, 62, 0.65);
+      border: 1px solid var(--glass-border);
+    }
+
+    .timeline-step.highlight {
+      border-color: var(--mint-border);
+      background: var(--mint-soft);
+    }
+
+    .timeline-step strong {
+      display: block;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .timeline-step.highlight strong {
+      color: var(--mint-accent);
+    }
+
+    .calc-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .curr-toggle {
+      display: inline-flex;
+      padding: 4px;
+      border-radius: var(--radius-pill);
+      background: rgba(2, 5, 18, 0.7);
+      border: 1px solid var(--glass-border);
+      margin-bottom: 20px;
+    }
+
+    .curr-btn {
+      min-height: 40px;
+      padding: 6px 20px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: transparent;
+      color: var(--text-soft);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .curr-btn.active {
+      background: var(--mint-accent);
+      color: #031A16;
+    }
+
+    .presets-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .preset-btn {
+      padding: 10px 8px;
+      border-radius: var(--radius-sm);
+      background: rgba(2, 5, 18, 0.55);
+      border: 1px solid var(--glass-border);
+      color: var(--text-soft);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .preset-btn.active,
+    .preset-btn:hover {
+      border-color: var(--mint-accent);
+      color: var(--mint-accent);
+      background: var(--mint-soft);
+    }
+
+    .slider-block {
+      margin-bottom: 22px;
+    }
+
+    .slider-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+    }
+
+    .slider-readout {
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--mint-accent);
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 99px;
+      background: rgba(2, 5, 18, 0.85);
+      border: 1px solid var(--glass-border);
+      outline: none;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--mint-accent);
+      border: 3px solid #031A16;
+      cursor: pointer;
+      box-shadow: 0 0 12px rgba(25, 226, 182, 0.55);
+    }
+
+    .calc-kpis {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .kpi-box {
+      background: rgba(4, 12, 38, 0.72);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+    }
+
+    .kpi-box.featured {
+      border-color: var(--mint-border);
+      background: linear-gradient(155deg, rgba(25, 226, 182, 0.14) 0%, rgba(4, 12, 38, 0.82) 100%);
+    }
+
+    .kpi-label {
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      margin-bottom: 6px;
+    }
+
+    .kpi-val {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--mint-accent);
+      line-height: 1.1;
+    }
+
+    .kpi-alt {
+      font-size: 0.84rem;
+      color: var(--ice-light);
+      margin-top: 2px;
+    }
+
+    .kpi-breakdown {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      border-top: 1px solid rgba(130, 185, 255, 0.12);
+      padding-top: 8px;
+    }
+
+    .ecosystem-callout {
+      margin-top: 20px;
+      padding: 20px 22px;
+      border-radius: var(--radius-sm);
+      background: rgba(25, 226, 182, 0.08);
+      border: 1px solid var(--mint-border);
+      font-size: 0.92rem;
+      color: var(--ice-light);
+    }
+
+    .ecosystem-callout strong {
+      color: var(--mint-accent);
+    }
+
+    .disclaimer {
+      margin-top: 14px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       SECTION 8: CLIENT CONVENIENCE & ZERO RISK
+       ========================================================================== */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .lux-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .lux-list li {
+      position: relative;
+      padding-left: 28px;
+      font-size: 0.96rem;
+      color: var(--text-soft);
+    }
+
+    .lux-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--mint-accent);
+    }
+
+    /* ==========================================================================
+       SECTION 9: FAQ ACCORDION
+       ========================================================================== */
+    .faq-wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color var(--transition);
+    }
+
+    .faq-item.open {
+      border-color: var(--ice-cyan);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 20px 24px;
+      background: transparent;
+      border: none;
+      color: #FFFFFF;
+      font-size: 1.02rem;
+      font-weight: 700;
+      text-align: left;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-plus {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(123, 196, 255, 0.14);
+      color: var(--ice-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .faq-body {
+      display: none;
+      padding: 0 24px 22px;
+      color: var(--text-soft);
+      font-size: 0.95rem;
+    }
+
+    .faq-item.open .faq-body {
+      display: block;
+    }
+
+    /* ==========================================================================
+       SECTION 10: 5 STEPS & FINAL CTA
+       ========================================================================== */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-bottom: 42px;
+    }
+
+    .step-card {
+      padding: 22px 18px;
+      text-align: left;
+    }
+
+    .step-num {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--ice-cyan);
+      margin-bottom: 8px;
+      line-height: 1;
+    }
+
+    .step-card h4 {
+      font-size: 1rem;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .step-card p {
+      font-size: 0.86rem;
+      color: var(--text-soft);
+    }
+
+    .final-cta-card {
+      text-align: center;
+      padding: 48px 28px;
+      background: linear-gradient(155deg, rgba(20, 56, 184, 0.48) 0%, rgba(5, 12, 38, 0.88) 100%);
+      border: 1px solid rgba(123, 196, 255, 0.36);
+    }
+
+    .regional-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(130, 185, 255, 0.16);
+      font-size: 0.88rem;
+      color: var(--text-soft);
+    }
+
+    footer {
+      padding: 40px 20px 56px;
+      text-align: center;
+      border-top: 1px solid rgba(130, 185, 255, 0.12);
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    /* ==========================================================================
+       VIDEO LIGHTBOX MODAL & TOAST
+       ========================================================================== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(2, 5, 18, 0.9);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-video-box {
+      position: relative;
+      width: 100%;
+      max-width: 960px;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: -46px;
+      right: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #FFFFFF;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--mint-accent);
+      color: #031A16;
+      font-weight: 800;
+      padding: 12px 24px;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 300;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ==========================================================================
+       RESPONSIVE
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid { grid-template-columns: repeat(2, 1fr); }
+      .sets-bar, .trust-strip { grid-template-columns: repeat(2, 1fr); }
+      .calc-layout, .h3-detail { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 820px) {
+      .nav-links { display: none; }
+      .mobile-menu-toggle { display: inline-flex; }
+      .science-grid, .two-col, .h3-tabs, .promo-timeline { grid-template-columns: 1fr; }
+      .compare-table thead { display: none; }
+      .compare-table tr {
+        display: block;
+        border-bottom: 1px solid rgba(130, 185, 255, 0.2);
+        padding: 14px 0;
+      }
+      .compare-table td {
+        display: block;
+        width: 100% !important;
+        padding: 6px 14px;
+        border-bottom: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .section { padding: 68px 0; }
+      .products-grid, .sets-bar, .trust-strip, .steps-grid, .calc-kpis, .presets-row {
+        grid-template-columns: 1fr;
+      }
+      .glass-card { padding: 20px; }
+      .brand-collab { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================================================
+       STICKY NAVBAR
+       ====================================================================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo">
+        <span class="brand-wordmark">LIŪMI</span>
+        <span class="brand-collab">× Coral Ambassadors</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#collection" data-i18n="navProduct">Продукт</a></li>
+          <li><a href="#science" data-i18n="navScience">Наука</a></li>
+          <li><a href="#calculator" data-i18n="navProfit">Выгода</a></li>
+          <li><a href="#trust" data-i18n="navRisks">Риски</a></li>
+          <li><a href="#join" data-i18n="navStart">Старт</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" id="btnRu">RU</button>
+          <button type="button" class="lang-btn" id="btnUa">UA</button>
+        </div>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#collection" data-i18n="navProduct">Продукт</a>
+      <a href="#science" data-i18n="navScience">Наука</a>
+      <a href="#calculator" data-i18n="navProfit">Выгода</a>
+      <a href="#trust" data-i18n="navRisks">Риски</a>
+      <a href="#join" data-i18n="navStart">Старт</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         SECTION 1: CINEMATIC FULL-BLEED VIDEO HERO
+         ==================================================================== -->
+    <section class="hero">
+      <canvas id="heroRippleCanvas" aria-hidden="true"></canvas>
+      <div class="hero-video-bg" aria-hidden="true">
+        <iframe
+          src="https://www.youtube.com/embed/5ySOK09PVwc?autoplay=1&mute=1&loop=1&playlist=5ySOK09PVwc&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&disablekb=1"
+          title="LIŪMI Background Commercial"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          tabindex="-1">
+        </iframe>
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="eyebrow" data-i18n="heroEyebrow">Официальная программа Coral Ambassadors • Запуск LIŪMI (Республика Корея)</div>
+        <h1 class="hero-title" data-i18n="heroTitle">
+          Рекомендуйте корейскую космецевтику <span class="chrome-text">LIŪMI</span> — и получайте до 20% с каждого заказа без вложений и склада
+        </h1>
+        <p class="hero-subtitle" data-i18n="heroSub">
+          Официальное партнёрство с брендом для косметологов, эстетистов и beauty/wellness-блогеров. Клиенты получают скидку −20% и доставку от бренда, а вы — доход с первых и повторных покупок в течение 12 месяцев.
+        </p>
+
+        <div class="hero-kpis">
+          <div class="hero-kpi-pill"><span class="dot"></span><span data-i18n="heroKpi1">0 € за вход и без склада</span></div>
+          <div class="hero-kpi-pill"><span class="dot"></span><span data-i18n="heroKpi2">20% первые 3 мес. → 10% далее</span></div>
+          <div class="hero-kpi-pill"><span class="dot"></span><span data-i18n="heroKpi3">−20% клубная скидка клиентам</span></div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#calculator" class="btn btn-luminous" data-i18n="heroCtaCalc">Рассчитать свой доход</a>
+          <button type="button" class="btn btn-glass" id="openVideoModalBtn" data-i18n="heroCtaVideo">▶ Смотреть фильм LIŪMI со звуком</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="rgba(20,56,184,0.22)" d="M0,32 C320,86 640,0 960,44 C1200,76 1340,38 1440,22 L1440,80 L0,80 Z"></path>
+        <path fill="#050C26" d="M0,52 C380,10 760,82 1140,36 C1290,18 1380,32 1440,42 L1440,80 L0,80 Z"></path>
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 2: DUAL AUDIENCE BENEFITS SWITCHER
+         ==================================================================== -->
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-mint" data-i18n="benEyebrow">ФОРМАТ ПАРТНЁРСТВА</div>
+          <h2 class="section-title" data-i18n="benTitle">Выгода, созданная под <span class="chrome-text">ваш формат работы</span></h2>
+          <p class="section-subtitle" data-i18n="benSub">Переключите роль и сравните классическую модель с официальным амбассадорством LIŪMI.</p>
+        </div>
+
+        <div class="segmented-wrap reveal">
+          <div class="segmented" role="tablist">
+            <button type="button" class="seg-tab active" data-aud="cosm" data-i18n="tabCosm">Я косметолог / эстетист</button>
+            <button type="button" class="seg-tab" data-aud="blog" data-i18n="tabBlog">Я beauty / wellness-блогер</button>
+          </div>
+        </div>
+
+        <div class="glass-card reveal" style="padding: 0; overflow: hidden;">
+          <table class="compare-table" id="compareTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: WATER INTELLIGENCE™ & H³ HYDRATION SYSTEM
+         ==================================================================== -->
+    <section class="section" id="philosophy">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="h3Eyebrow">WATER INTELLIGENCE™ • КОРЕЙСКАЯ ИНЖЕНЕРИЯ</div>
+          <h2 class="section-title" data-i18n="h3Title">Система увлажнения <span class="chrome-text">H³ Hydration System</span></h2>
+        </div>
+
+        <blockquote class="h3-quote reveal" data-i18n="h3Quote">
+          «Увлажнённость — это не ощущение. Это фундаментальное состояние кожи. Большинство средств просто добавляют воду сверху. LIŪMI активирует собственные механизмы кожи управлять влагой — Water Intelligence™.»
+        </blockquote>
+
+        <div class="h3-tabs reveal" id="h3Tabs"></div>
+        <div class="glass-card reveal" id="h3DetailCard"></div>
+
+        <div class="clean-callout reveal" data-i18n="cleanCallout">
+          4 шага вместо 10 — корейская инженерия формул (Clean Beauty: без парабенов, сульфатов и минеральных масел)
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: THE LIŪMI COLLECTION (6 PRODUCTS + SETS)
+         ==================================================================== -->
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="colEyebrow">КОЛЛЕКЦИЯ LIŪMI • СДЕЛАНО В РЕСПУБЛИКЕ КОРЕЯ</div>
+          <h2 class="section-title" data-i18n="colTitle">6 интеллектуальных формул <span class="chrome-text">в 4 шагах ухода</span></h2>
+          <p class="section-subtitle" data-i18n="colSub">Выберите тип кожи или посмотрите всю коллекцию с точными клубными ценами (−20% для ваших клиентов).</p>
+        </div>
+
+        <div class="filter-bar reveal" id="productFilterBar"></div>
+        <div class="products-grid reveal" id="productsGrid"></div>
+
+        <div class="sets-bar reveal" id="setsBar"></div>
+
+        <div class="hero-actions reveal" style="margin-top: 28px;">
+          <a href="https://ua.coral.club/shop/liumi/" target="_blank" rel="noopener noreferrer" class="btn btn-glass" data-i18n="btnCatalog">Официальный каталог LIŪMI ↗</a>
+          <a href="https://ua.coral.club/upload/iblock/72d/cdlsjwrshb3krqyzhflip4jxboj6v088.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-glass" data-i18n="btnPdf">Официальная PDF-презентация ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: VERIFIED SCIENTIFIC RESEARCH (PUBMED)
+         ==================================================================== -->
+    <section class="section" id="science">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="sciEyebrow">ДОКАЗАТЕЛЬНАЯ БАЗА • PUBMED / NIH</div>
+          <h2 class="section-title" data-i18n="sciTitle">Научная база компонентов: <span class="chrome-text">проверяйте на PubMed</span>, а не верьте на слово</h2>
+          <p class="section-subtitle" data-i18n="sciSub">За каждой ключевой молекулой LIŪMI стоят рецензируемые клинические и биохимические исследования. Каждая ссылка ведёт напрямую на Национальную медицинскую библиотеку США (PubMed / NIH).</p>
+        </div>
+
+        <div class="science-grid reveal" id="scienceGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: CINEMATIC VIDEO SHOWCASE & BRAND CREDIBILITY
+         ==================================================================== -->
+    <section class="section" id="film">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="filmEyebrow">ИМИДЖЕВЫЙ ФИЛЬМ И НАДЁЖНОСТЬ БРЕНДА</div>
+          <h2 class="section-title" data-i18n="filmTitle">Эстетика <span class="chrome-text">LIŪMI</span> и 28 лет репутации Coral Club</h2>
+        </div>
+
+        <div class="video-bezel reveal">
+          <div class="video-ratio">
+            <iframe
+              src="https://www.youtube.com/embed/5ySOK09PVwc?rel=0"
+              title="LIŪMI Brand Film"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 34px;" class="reveal">
+          <a href="https://youtu.be/5ySOK09PVwc" target="_blank" rel="noopener noreferrer" class="btn btn-glass" data-i18n="filmFallback">Открыть фильм на YouTube ↗</a>
+        </div>
+
+        <div class="trust-strip reveal" id="trustStrip"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7: INTERACTIVE FINANCIAL CALCULATOR
+         ==================================================================== -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-mint" data-i18n="calcEyebrow">AMBASSADORS 2.0 • МАТЕМАТИКА ДОХОДА</div>
+          <h2 class="section-title" data-i18n="calcTitle">Новые + Повторные заказы = <span class="chrome-text">ваш доход</span></h2>
+          <p class="section-subtitle" data-i18n="calcSub">Прозрачный расчёт на базе официальных условий кампании Ambassadors 2.0 (для заявок до 28 февраля 2027).</p>
+        </div>
+
+        <div class="promo-timeline reveal" id="promoTimeline"></div>
+
+        <div class="glass-card calc-layout reveal">
+          <div>
+            <div class="curr-toggle" role="group" aria-label="Currency">
+              <button type="button" class="curr-btn active" id="currEur">€ (EUR)</button>
+              <button type="button" class="curr-btn" id="currUah">₴ (UAH)</button>
+            </div>
+
+            <div class="presets-row" id="calcPresets"></div>
+
+            <div class="slider-block">
+              <div class="slider-top">
+                <label for="slClients" data-i18n="slClients">Новых клиентов в месяц</label>
+                <span class="slider-readout" id="outClients">15</span>
+              </div>
+              <input type="range" id="slClients" min="5" max="60" step="1" value="15">
+            </div>
+
+            <div class="slider-block">
+              <div class="slider-top">
+                <label for="slCheck" data-i18n="slCheck">Средний чек первого заказа LIŪMI</label>
+                <span class="slider-readout" id="outCheck">164 €</span>
+              </div>
+              <input type="range" id="slCheck" min="110" max="250" step="2" value="164">
+            </div>
+
+            <div class="slider-block" style="margin-bottom: 0;">
+              <div class="slider-top">
+                <label for="slRepeat" data-i18n="slRepeat">Доля клиентов с повторными заказами</label>
+                <span class="slider-readout" id="outRepeat">45%</span>
+              </div>
+              <input type="range" id="slRepeat" min="20" max="70" step="5" value="45">
+            </div>
+          </div>
+
+          <div>
+            <div class="calc-kpis">
+              <div class="kpi-box">
+                <div class="kpi-label" data-i18n="kpiM3Label">Месяц 3 (промо 20%)</div>
+                <div class="kpi-val" id="kpiM3">0 €</div>
+                <div class="kpi-alt" id="kpiM3Alt">(0 ₴)</div>
+                <div class="kpi-breakdown" id="kpiM3Break"></div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-label" data-i18n="kpiM6Label">Месяц 6 (10% + база)</div>
+                <div class="kpi-val" id="kpiM6">0 €</div>
+                <div class="kpi-alt" id="kpiM6Alt">(0 ₴)</div>
+                <div class="kpi-breakdown" id="kpiM6Break"></div>
+              </div>
+              <div class="kpi-box featured">
+                <div class="kpi-label" data-i18n="kpiSum6Label">Итого за 6 месяцев</div>
+                <div class="kpi-val" id="kpiSum6">0 €</div>
+                <div class="kpi-alt" id="kpiSum6Alt">(0 ₴)</div>
+                <div class="kpi-breakdown" id="kpiSum6Break"></div>
+              </div>
+              <div class="kpi-box featured">
+                <div class="kpi-label" data-i18n="kpiSum12Label">Итого за 12 месяцев</div>
+                <div class="kpi-val" id="kpiSum12">0 €</div>
+                <div class="kpi-alt" id="kpiSum12Alt">(0 ₴)</div>
+                <div class="kpi-breakdown" id="kpiSum12Break"></div>
+              </div>
+            </div>
+
+            <div class="ecosystem-callout" id="ecosystemCallout"></div>
+            <p class="disclaimer" data-i18n="calcDisclaimer">
+              Приведённые расчёты являются иллюстративным примером математики программы и не представляют собой обещание гарантированного или типичного дохода.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 8: CLIENT CONVENIENCE & ZERO REPUTATIONAL RISK
+         ==================================================================== -->
+    <section class="section" id="trust">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-mint" data-i18n="riskEyebrow">КОМПЛАЕНС И СЕРВИС</div>
+          <h2 class="section-title" data-i18n="riskTitle">Удобство для клиентов и <span class="chrome-text">0 репутационных рисков</span></h2>
+        </div>
+
+        <div class="two-col reveal">
+          <div class="glass-card">
+            <h3 style="font-size: 1.7rem;" data-i18n="clientColTitle">Почему ваши клиенты и подписчики скажут спасибо</h3>
+            <ul class="lux-list" id="clientColList"></ul>
+          </div>
+          <div class="glass-card">
+            <h3 style="font-size: 1.7rem;" data-i18n="riskColTitle">0 репутационных рисков: прозрачные правила программы</h3>
+            <ul class="lux-list" id="riskColList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 9: HONEST FAQ ACCORDION
+         ==================================================================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow" data-i18n="faqEyebrow">ЧЕСТНЫЕ ОТВЕТЫ</div>
+          <h2 class="section-title" data-i18n="faqTitle">Частые вопросы <span class="chrome-text">перед стартом</span></h2>
+        </div>
+        <div class="faq-wrap reveal" id="faqContainer"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 10: 5 STEPS TO JOIN + FINAL CTA
+         ==================================================================== -->
+    <section class="section" id="join">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow eyebrow-mint" data-i18n="joinEyebrow">5 ПРОСТЫХ ШАГОВ</div>
+          <h2 class="section-title" data-i18n="joinTitle">Как стать амбассадором <span class="chrome-text">LIŪMI × Coral Club</span></h2>
+        </div>
+
+        <div class="steps-grid reveal" id="stepsGrid"></div>
+
+        <div class="glass-card final-cta-card reveal">
+          <div class="eyebrow eyebrow-mint" id="curatorBadge">Куратор программы: Валентин</div>
+          <h2 class="section-title" data-i18n="ctaTitle">Готовы обсудить участие и условия для вашего региона?</h2>
+          <p class="section-subtitle" style="margin-bottom: 28px;" data-i18n="ctaSub">
+            Назначьте короткую 15-минутную видеовстречу — разберём составы LIŪMI, покажем математику и поможем корректно подать заявку в комиссию бренда.
+          </p>
+          <div class="hero-actions">
+            <a href="#join" id="primaryCtaLink" class="btn btn-mint" data-i18n="ctaPrimary">Записаться на 15-минутную видеовстречу</a>
+            <button type="button" class="btn btn-glass" id="copyAmbassadorBtn" data-i18n="ctaCopy">Скопировать сообщение «АМБАССАДОР»</button>
+          </div>
+
+          <div class="regional-links">
+            <span><span data-i18n="regEu">Европа и Украина:</span> <a href="https://start.coral.club/ambassadors" target="_blank" rel="noopener noreferrer">start.coral.club/ambassadors ↗</a></span>
+            <span><span data-i18n="regUs">США и Канада:</span> <a href="https://affiliate.coral.club/" target="_blank" rel="noopener noreferrer">affiliate.coral.club ↗</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="margin-bottom: 8px; color: var(--ice-light); font-weight: 600;">LIŪMI × Coral Ambassadors</p>
+      <p data-i18n="footerNote">
+        Пилотная фаза программы Coral Ambassadors (участие с 18 лет, индивидуальный отбор комиссией бренда). Амбассадоры действуют как независимые подрядчики. Все приведённые финансовые расчёты являются ориентировочными и не гарантируют доход. Косметика LIŪMI не является лекарственным средством.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Video Lightbox Modal -->
+  <div class="modal-overlay" id="videoModal" role="dialog" aria-modal="true" aria-label="LIŪMI Film">
+    <div class="modal-video-box">
+      <button type="button" class="modal-close" id="closeVideoModalBtn" aria-label="Close">✕</button>
+      <div class="video-ratio">
+        <iframe id="modalVideoFrame" src="" title="LIŪMI Commercial" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* ========================================================================
+       URL PARAMETERS PERSONALIZATION (?name=...&tg=...&ref=...)
+       ======================================================================== */
+    const urlParams = new URLSearchParams(window.location.search);
+    const PARTNER = {
+      name: (urlParams.get('name') || 'Валентин').trim(),
+      tg: (urlParams.get('tg') || '').trim(),
+      ref: (urlParams.get('ref') || '').trim()
+    };
+
+    const EUR_TO_UAH = 44;
+
+    /* ========================================================================
+       STUDIO SVG BOTTLE GENERATOR (PHOTOREALISTIC COBALT + CHROME CAPS)
+       ======================================================================== */
+    function renderBottleSVG(sku, shortName, vol) {
+      const isPump = sku === '5801';
+      const isDropper = sku === '5803' || sku === '5805';
+      const isJar = sku === '5804' || sku === '5806';
+      const gradId = `cobalt_${sku}`;
+      const chromeId = `chrome_${sku}`;
+
+      let shape = '';
+      if (isJar) {
+        shape = `
+          <!-- Chrome Cap -->
+          <rect x="38" y="88" width="94" height="32" rx="6" fill="url(#${chromeId})" />
+          <rect x="38" y="116" width="94" height="4" fill="#030924" opacity="0.55" />
+          <!-- Cobalt Jar Body -->
+          <rect x="36" y="120" width="98" height="92" rx="14" fill="url(#${gradId})" />
+          <rect x="48" y="124" width="12" height="84" rx="6" fill="#FFFFFF" opacity="0.18" />
+          <text x="85" y="158" text-anchor="middle" fill="#F0F6FF" font-family="Cormorant Garamond, serif" font-size="18" letter-spacing="3">LIŪMI</text>
+          <text x="85" y="176" text-anchor="middle" fill="#C8E6FF" font-family="Manrope, sans-serif" font-size="6.5" font-weight="600">${shortName}</text>
+          <text x="85" y="196" text-anchor="middle" fill="#7BC4FF" font-family="Manrope, sans-serif" font-size="6">${vol}</text>
+        `;
+      } else if (isDropper) {
+        shape = `
+          <!-- Chrome Dropper Collar & Bulb -->
+          <rect x="74" y="34" width="22" height="24" rx="10" fill="url(#${chromeId})" />
+          <rect x="64" y="56" width="42" height="24" rx="4" fill="url(#${chromeId})" />
+          <rect x="64" y="78" width="42" height="4" fill="#030924" opacity="0.5" />
+          <!-- Cobalt Serum Bottle -->
+          <rect x="52" y="82" width="66" height="130" rx="10" fill="url(#${gradId})" />
+          <rect x="60" y="88" width="9" height="118" rx="4" fill="#FFFFFF" opacity="0.22" />
+          <text x="85" y="132" text-anchor="middle" fill="#F0F6FF" font-family="Cormorant Garamond, serif" font-size="16" letter-spacing="2.5">LIŪMI</text>
+          <text x="85" y="150" text-anchor="middle" fill="#C8E6FF" font-family="Manrope, sans-serif" font-size="6" font-weight="600">${shortName}</text>
+          <text x="85" y="194" text-anchor="middle" fill="#7BC4FF" font-family="Manrope, sans-serif" font-size="6">${vol}</text>
+        `;
+      } else if (isPump) {
+        shape = `
+          <!-- Anodized Cobalt Pump Top (matching uploaded Cleanser photo) -->
+          <rect x="56" y="28" width="58" height="36" rx="6" fill="url(#${gradId})" />
+          <rect x="81" y="34" width="8" height="14" rx="2" fill="#020512" opacity="0.7" />
+          <rect x="56" y="62" width="58" height="3" fill="#020512" opacity="0.55" />
+          <!-- Tall Cobalt Body -->
+          <rect x="56" y="65" width="58" height="147" rx="8" fill="url(#${gradId})" />
+          <rect x="64" y="70" width="9" height="136" rx="4" fill="#FFFFFF" opacity="0.22" />
+          <text x="85" y="106" text-anchor="middle" fill="#F0F6FF" font-family="Cormorant Garamond, serif" font-size="16" letter-spacing="2.5">LIŪMI</text>
+          <text x="85" y="182" text-anchor="middle" fill="#C8E6FF" font-family="Manrope, sans-serif" font-size="6" font-weight="600">${shortName}</text>
+          <text x="85" y="198" text-anchor="middle" fill="#7BC4FF" font-family="Manrope, sans-serif" font-size="6">${vol}</text>
+        `;
+      } else {
+        // Toner: tall bottle with mirror chrome cap
+        shape = `
+          <rect x="58" y="32" width="54" height="38" rx="6" fill="url(#${chromeId})" />
+          <rect x="58" y="68" width="54" height="3" fill="#020512" opacity="0.5" />
+          <rect x="54" y="71" width="62" height="141" rx="9" fill="url(#${gradId})" />
+          <rect x="62" y="76" width="10" height="130" rx="5" fill="#FFFFFF" opacity="0.22" />
+          <text x="85" y="114" text-anchor="middle" fill="#F0F6FF" font-family="Cormorant Garamond, serif" font-size="16" letter-spacing="2.5">LIŪMI</text>
+          <text x="85" y="176" text-anchor="middle" fill="#C8E6FF" font-family="Manrope, sans-serif" font-size="6" font-weight="600">${shortName}</text>
+          <text x="85" y="194" text-anchor="middle" fill="#7BC4FF" font-family="Manrope, sans-serif" font-size="6">${vol}</text>
+        `;
+      }
+
+      return `
+        <svg class="bottle-svg" viewBox="0 0 170 245" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="${gradId}" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#061242"/>
+              <stop offset="28%" stop-color="#1C47DB"/>
+              <stop offset="52%" stop-color="#2962FF"/>
+              <stop offset="82%" stop-color="#0D2584"/>
+              <stop offset="100%" stop-color="#040C2E"/>
+            </linearGradient>
+            <linearGradient id="${chromeId}" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#6B83A8"/>
+              <stop offset="25%" stop-color="#F4F9FF"/>
+              <stop offset="55%" stop-color="#8FA8CF"/>
+              <stop offset="80%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#5E769C"/>
+            </linearGradient>
+          </defs>
+          <!-- Floor Reflection -->
+          <ellipse cx="85" cy="222" rx="48" ry="8" fill="#2962FF" opacity="0.28"/>
+          ${shape}
+          <!-- Water Droplets -->
+          <circle cx="66" cy="142" r="3" fill="#C8E6FF" opacity="0.55"/>
+          <circle cx="101" cy="162" r="2.2" fill="#FFFFFF" opacity="0.6"/>
+          <circle cx="96" cy="122" r="1.8" fill="#7BC4FF" opacity="0.55"/>
+        </svg>
+      `;
+    }
+
+    /* ========================================================================
+       BILINGUAL DICTIONARY (RU | UA)
+       ======================================================================== */
+    const I18N = {
+      ru: {
+        pageTitle: 'LIŪMI × Coral Ambassadors — Официальная партнёрская программа',
+        navProduct: 'Продукт', navScience: 'Наука', navProfit: 'Выгода', navRisks: 'Риски', navStart: 'Старт',
+        heroEyebrow: 'Официальная программа Coral Ambassadors • Запуск LIŪMI (Республика Корея)',
+        heroTitle: 'Рекомендуйте корейскую космецевтику <span class="chrome-text">LIŪMI</span> — и получайте до 20% с каждого заказа без вложений и склада',
+        heroSub: 'Официальное партнёрство с брендом для косметологов, эстетистов и beauty/wellness-блогеров. Клиенты получают скидку −20% и доставку от бренда, а вы — доход с первых и повторных покупок в течение 12 месяцев.',
+        heroKpi1: '0 € за вход и без склада',
+        heroKpi2: '20% первые 3 мес. → 10% далее',
+        heroKpi3: '−20% клубная скидка клиентам',
+        heroCtaCalc: 'Рассчитать свой доход',
+        heroCtaVideo: '▶ Смотреть фильм LIŪMI со звуком',
+
+        benEyebrow: 'ФОРМАТ ПАРТНЁРСТВА',
+        benTitle: 'Выгода, созданная под <span class="chrome-text">ваш формат работы</span>',
+        benSub: 'Переключите роль и сравните классическую модель с официальным амбассадорством LIŪMI.',
+        tabCosm: 'Я косметолог / эстетист',
+        tabBlog: 'Я beauty / wellness-блогер',
+        compare: {
+          cosm: {
+            h1: 'Критерий', h2: 'Обычная полка в кабинете', h3: 'Coral Ambassadors (LIŪMI)',
+            rows: [
+              ['Стартовые вложения', '1 500–5 000 € замороженных денег', '0 €'],
+              ['Риск просрочки и неликвида', 'На вас', '0 € — склад и логистика на бренде'],
+              ['Клиент уехал в другую страну / город', 'Вы потеряли доход', 'Заказывает в Украине, ЕС или США — комиссия ваша'],
+              ['Время на выдачу, оплату, посылки', 'Ваше время', '0 минут — просто даёте личную ссылку'],
+              ['Повторная покупка через 2–3 месяца', 'Только если вернётся в кабинет', 'Автоматически онлайн — 12 месяцев с 1-го заказа']
+            ]
+          },
+          blog: {
+            h1: 'Критерий', h2: 'Разовая рекламная интеграция', h3: 'Долгосрочное амбассадорство LIŪMI',
+            rows: [
+              ['Оплата', 'Один раз за сторис и забыли', '20% первые 3 мес., далее 10% со всех повторных покупок (12 мес.)'],
+              ['Польза для подписчиков', 'Обычная реклама', 'Реальная клубная скидка −20% по вашей ссылке'],
+              ['Требования к охватам', 'Нужны сотни тысяч', 'Не нужны миллионы — ценятся доверие и живая аудитория (18+)'],
+              ['Бонусы от бренда', 'Нет', 'Возможны Welcome Kit, ранний доступ к новинкам, гайды и ивенты Coral Vibe']
+            ]
+          }
+        },
+
+        h3Eyebrow: 'WATER INTELLIGENCE™ • КОРЕЙСКАЯ ИНЖЕНЕРИЯ',
+        h3Title: 'Система увлажнения <span class="chrome-text">H³ Hydration System</span>',
+        h3Quote: '«Увлажнённость — это не ощущение. Это фундаментальное состояние кожи. Большинство средств просто добавляют воду сверху. LIŪMI активирует собственные механизмы кожи управлять влагой — Water Intelligence™.»',
+        h3Levels: [
+          {
+            code: 'H¹', name: 'Hydro Capture — Притягивание влаги',
+            desc: 'Фиксация воды в корнеоцитах через натуральный увлажняющий фактор (NMF). Мгновенное и глубокое насыщение рогового слоя без липкости.',
+            actives: ['Гиалуроновая кислота', 'Бета-глюкан', 'Пантенол', 'Морские полисахариды']
+          },
+          {
+            code: 'H²', name: 'Hydro Retention — Удержание влаги',
+            desc: 'Укрепление липидного барьера и выраженное снижение трансэпидермальной потери воды (TEWL) для плотной, эластичной кожи.',
+            actives: ['Пентацерамиды (5 видов)', 'Сквалан', 'Фитосфингозин', 'Холестерин']
+          },
+          {
+            code: 'H³', name: 'Hydro Protection — Защита и устойчивость',
+            desc: 'Стабильный баланс под нагрузкой сухого воздуха, УФ и перепадов температур — клеточная адаптация и антивозрастная поддержка.',
+            actives: ['Эктоин', 'Pseudoalteromonas antarctica NF3', 'Ниацинамид', 'Постбиотики', '15 пептидов', 'Морские водоросли']
+          }
+        ],
+        h3ActivesLabel: 'Ключевые компоненты уровня:',
+        cleanCallout: '4 шага вместо 10 — корейская инженерия формул (Clean Beauty: без парабенов, сульфатов и минеральных масел)',
+
+        colEyebrow: 'КОЛЛЕКЦИЯ LIŪMI • СДЕЛАНО В РЕСПУБЛИКЕ КОРЕЯ',
+        colTitle: '6 интеллектуальных формул <span class="chrome-text">в 4 шагах ухода</span>',
+        colSub: 'Выберите тип кожи или посмотрите всю коллекцию с точными клубными ценами (−20% для ваших клиентов).',
+        filters: [
+          { id: 'all', label: 'Все 6 средств' },
+          { id: 'dry', label: 'Сухая и возрастная кожа' },
+          { id: 'combo', label: 'Комбинированная и жирная кожа' },
+          { id: 'sets', label: 'Готовые наборы' }
+        ],
+        clubPriceLabel: 'Клубная (−20%)',
+        products: [
+          { sku: '5801', short: 'PURIFYING GEL', name: 'Purifying Gel Cleanser', vol: '120 ml', step: 'Шаг 1 · Очищение', hit: '', tags: ['all', 'dry', 'combo'], actives: 'Эктоин, церамид NP, фитосфингозин, сквалан, ниацинамид, папаин, мягкая гликолевая кислота.', skin: 'Для всех типов кожи', club: '1 200 ₴ / ~30 €', retail: '1 500 ₴' },
+          { sku: '5802', short: 'HYDRA-INFUSION', name: 'Hydra-Infusion Toner', vol: '150 ml', step: 'Шаг 2 · Тонизирование', hit: '', tags: ['all', 'dry', 'combo'], actives: 'PDRN (Sodium DNA), постбиотики (Lactobacillus / Lactococcus Ferment), гиалуроновая кислота, пантенол, бета-глюкан, аллантоин.', skin: 'Для всех типов кожи', club: '1 560 ₴ / ~35 €', retail: '1 950 ₴' },
+          { sku: '5803', short: 'BALANCING SERUM', name: 'Balancing Repair Serum', vol: '30 ml', step: 'Шаг 3 · Баланс', hit: '', tags: ['all', 'combo'], actives: 'Барьерный и себорегулирующий комплекс, ровный тон и баланс для комбинированной и жирной кожи.', skin: 'Комбинированная и жирная кожа', club: '1 960 ₴ / ~49 €', retail: '2 450 ₴' },
+          { sku: '5805', short: 'CONTOUR SERUM', name: 'Contour Serum', vol: '30 ml', step: 'Шаг 3 · Лифтинг', hit: 'ХИТ ЛИНЕЙКИ', tags: ['all', 'dry', 'combo'], actives: 'Микроиглы-спикулы из пресноводной губки, 15 пептидов (Acetyl Tetrapeptide-5, Dipeptide-2), бакучиол, морские водоросли. Вечером 2–3 раза в неделю.', skin: 'Антивозрастной лифтинг', club: '2 480 ₴ / ~55 €', retail: '3 100 ₴' },
+          { sku: '5804', short: 'HYDRA-BARRIER', name: 'Hydra-Barrier Gel Cream', vol: '50 ml', step: 'Шаг 4 · Крем-гель', hit: '', tags: ['all', 'combo'], actives: 'Экзосомы центеллы азиатской, пентацерамиды (5 видов церамидов), эктоин, ниацинамид, аденозин.', skin: 'Комбинированная и жирная кожа', club: '2 200 ₴ / ~52 €', retail: '2 750 ₴' },
+          { sku: '5806', short: 'DEEP RENEWAL', name: 'Deep Renewal Cream', vol: '50 ml', step: 'Шаг 4 · Питание', hit: '', tags: ['all', 'dry'], actives: 'PDRN, двойной коллаген, пептиды, церамиды, холестерин.', skin: 'Нормальная, сухая и возрастная кожа', club: '2 320 ₴ / ~56 €', retail: '2 900 ₴' }
+        ],
+        sets: [
+          { name: 'Комфорт Аква', price: '4 760 ₴' },
+          { name: 'Баланс Аква', price: '6 560 ₴' },
+          { name: 'Архитектура Аква', price: '7 080 ₴' },
+          { name: 'Полная коллекция', price: '10 880 ₴' }
+        ],
+        btnCatalog: 'Официальный каталог LIŪMI ↗',
+        btnPdf: 'Официальная PDF-презентация ↗',
+
+        sciEyebrow: 'ДОКАЗАТЕЛЬНАЯ БАЗА • PUBMED / NIH',
+        sciTitle: 'Научная база компонентов: <span class="chrome-text">проверяйте на PubMed</span>, а не верьте на слово',
+        sciSub: 'За каждой ключевой молекулой LIŪMI стоят рецензируемые клинические и биохимические исследования. Каждая ссылка ведёт напрямую на Национальную медицинскую библиотеку США (PubMed / NIH).',
+        sciBtn: 'Открыть исследование на PubMed ↗',
+        studies: [
+          { mol: 'PDRN (Полидезоксирибонуклеотид)', title: 'Регенерация матрикса и защита от фотостарения', text: 'Активация аденозиновых A2A-рецепторов, регенерация внеклеточного матрикса, защита от УФ-индуцированного старения и укрепление барьера кожи.', meta: 'Int J Mol Sci, 2025 (Seoul, Korea) • PMID: 41516097', links: [{ label: 'PubMed (41516097) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/41516097/' }] },
+          { mol: 'Бакучиол vs Ретинол (РКИ)', title: 'Сопоставимый с ретинолом эффект без раздражения', text: 'Двойное слепое рандомизированное 12-недельное клиническое исследование (n=44): сопоставимое с ретинолом сокращение площади морщин и гиперпигментации без шелушения и жжения.', meta: 'Dhaliwal et al., Br J Dermatol, 2019 (UC Davis, USA) • PMID: 29947134', links: [{ label: 'PubMed (29947134) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/29947134/' }] },
+          { mol: 'Эктоин (in vivo)', title: 'Клеточная защита и длительное удержание влаги', text: 'Рандомизированное плацебо-контролируемое исследование in vivo: подтверждённая клеточная защита, длительное удержание влаги и антивозрастной эффект.', meta: 'Heinrich, Garbe, Tronnier, Skin Pharmacol Physiol, 2007 (Germany) • PMID: 17519560', links: [{ label: 'PubMed (17519560) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/17519560/' }] },
+          { mol: 'Микроиглы-спикулы', title: 'Безинъекционная трансдермальная доставка активов', text: 'Микроспикулы пресноводной губки усиливают проникновение активных молекул через роговой слой и повышают эластичность кожи без раздражения.', meta: 'Tansathien et al., Biol Pharm Bull, 2019 • PMID: 31257296', links: [{ label: 'PubMed (31257296) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/31257296/' }] },
+          { mol: 'Сигнальные пептиды', title: 'Профилактика клеточного старения и синтез коллагена', text: 'Современный обзор механизмов действия косметических пептидов в профилактике клеточного старения кожи и поддержке синтеза коллагена.', meta: 'Biomolecules, 2025 • PMID: 39858482', links: [{ label: 'PubMed (39858482) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/39858482/' }] },
+          { mol: 'Центелла + Церамиды', title: 'Защита кератиноцитов и снижение потери влаги (TEWL)', text: 'Мадекассосид центеллы азиатской и комплекс церамидов защищают кератиноциты от УФ-повреждений, поддерживают синтез коллагена и снижают TEWL.', meta: 'Tissue Barriers, 2026 (40667819) & J Cosmet Dermatol, 2025 (40099382)', links: [{ label: 'PubMed (40667819) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/40667819/' }, { label: 'PubMed (40099382) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/40099382/' }] }
+        ],
+
+        filmEyebrow: 'ИМИДЖЕВЫЙ ФИЛЬМ И НАДЁЖНОСТЬ БРЕНДА',
+        filmTitle: 'Эстетика <span class="chrome-text">LIŪMI</span> и 28 лет репутации Coral Club',
+        filmFallback: 'Открыть фильм на YouTube ↗',
+        trust: [
+          { num: '28 лет', label: 'На мировом рынке (старт в Торонто)' },
+          { num: '30+ стран', label: 'Прямая доставка (Украина, ЕС, США)' },
+          { num: 'GMP / ISO', label: 'Международные стандарты GMP, HACCP, ISO' },
+          { num: 'USA SAB', label: 'Научно-консультативный совет в США' }
+        ],
+
+        calcEyebrow: 'AMBASSADORS 2.0 • МАТЕМАТИКА ДОХОДА',
+        calcTitle: 'Новые + Повторные заказы = <span class="chrome-text">ваш доход</span>',
+        calcSub: 'Прозрачный расчёт на базе официальных условий кампании Ambassadors 2.0 (для заявок до 28 февраля 2027).',
+        timeline: [
+          { title: '1–3 полных месяца: 20%', text: 'Промо-ставка для заявок до 28.02.2027 (напр.: одобрили в ноябре → дек, янв, фев по 20%).', hl: true },
+          { title: 'С 4-го месяца: 10%', text: 'Постоянная ставка амбассадора или переход в статус Дистрибьютора по желанию.', hl: false },
+          { title: '12 месяцев закрепления', text: 'Комиссия начисляется со всех повторных заказов клиента в течение года с 1-го заказа.', hl: false }
+        ],
+        presets: [
+          { id: 'micro', label: 'Микро-блог (10/мес)', clients: 10, check: 164 },
+          { id: 'cosm', label: 'Косметолог (15/мес)', clients: 15, check: 164 },
+          { id: 'studio', label: 'Студия / блог (35/мес)', clients: 35, check: 180 }
+        ],
+        slClients: 'Новых клиентов в месяц',
+        slCheck: 'Средний чек первого заказа LIŪMI',
+        slRepeat: 'Доля клиентов с повторными заказами',
+        kpiM3Label: 'Месяц 3 (промо 20%)',
+        kpiM6Label: 'Месяц 6 (10% + база)',
+        kpiSum6Label: 'Накопленный итог за 6 мес.',
+        kpiSum12Label: 'Накопленный итог за 12 мес.',
+        breakFmt: (n, r) => `Новые: ${n} + Повторные: ${r}`,
+        ecoHtml: '<strong>Почему повторные покупки растут сами:</strong> когда клиент видит результат на коже от LIŪMI, он органично подключает внутренние флагманы бренда — жидкий морской коллаген <strong>Promarine Collagen Peptides</strong> и минеральную композицию <strong>Coral-Mine</strong>. Повторные покупки идут на автопилоте, а комиссия начисляется без дополнительных усилий.',
+        calcDisclaimer: 'Приведённые расчёты являются иллюстративным примером математики программы и не представляют собой обещание гарантированного или типичного дохода.',
+
+        riskEyebrow: 'КОМПЛАЕНС И СЕРВИС',
+        riskTitle: 'Удобство для клиентов и <span class="chrome-text">0 репутационных рисков</span>',
+        clientColTitle: 'Почему ваши клиенты и подписчики скажут спасибо',
+        clientList: [
+          'Официальная клубная скидка <strong>−20%</strong> сразу при регистрации по вашей ссылке.',
+          '<strong>100% оригинал</strong> напрямую со склада Coral Club (без подделок с маркетплейсов).',
+          'Быстрая доставка по Украине, странам Европы и Северной Америки.',
+          'Понятная 4-шаговая система — клиент не путается в 10 баночках.'
+        ],
+        riskColTitle: '0 репутационных рисков: прозрачные правила программы',
+        riskList: [
+          '<strong>Партнёрство с брендом, а не рекрутинг</strong> — вы никого не зовёте в сетевой бизнес.',
+          '<strong>Индивидуальный отбор комиссией</strong> — в программу попадают не все; это сохраняет статус.',
+          '<strong>Честная маркировка рекламы</strong> (<code>#ad</code> / <code>#ambassador</code> / <code>WERBUNG</code>) и одобренные материалы бренда.',
+          '<strong>Никаких медицинских обещаний</strong> («лечение болезней») и никаких обещаний гарантированного дохода.',
+          '<strong>Прозрачные выплаты ежемесячно</strong> по акту/инвойсу (как независимый подрядчик) либо зачислением на <strong>Coral Wallet</strong>.'
+        ],
+
+        faqEyebrow: 'ЧЕСТНЫЕ ОТВЕТЫ',
+        faqTitle: 'Частые вопросы <span class="chrome-text">перед стартом</span>',
+        faqs: [
+          { q: '1. Это сетевой маркетинг (MLM)? Не пострадает ли моя репутация?', a: 'Нет. Coral Ambassadors — официальная партнёрская программа бренда. Вы не строите структуру и никого не рекрутируете в сетевой бизнес. Вы просто рекомендуете корейский уход LIŪMI по личной ссылке, как в партнёрской программе любого мирового косметического бренда.' },
+          { q: '2. Я косметолог, у меня на полке наценка 35–40%. Зачем мне 10–20%?', a: 'На полке вы замораживаете 1 500–5 000 € в закупке, несёте риск сроков годности и продаёте только в кабинете. Здесь 0 € вложений и без склада: клиент сам оформляет доставку в Украине, ЕС или США со скидкой −20%, а вы получаете 20% первые 3 месяца и 10% далее со всех повторных заказов в течение 12 месяцев.' },
+          { q: '3. А вдруг качество окажется слабым и клиенты будут недовольны?', a: 'LIŪMI создана в Республике Корея по стандартам Clean Beauty с доказательными активами (PDRN, бакучиол, эктоин, спикулы, 15 пептидов, пентацерамиды) — вы можете проверить исследования на PubMed прямо выше. Бренду Coral Club 28 лет, стандарты GMP, HACCP, ISO.' },
+          { q: '4. У меня небольшой блог (2–10 тыс. подписчиков) — меня вообще одобрят?', a: 'Да. Миллионные охваты не обязательны — в теме ухода за кожей микро- и нано-блоги часто показывают самую высокую конверсию за счёт доверия. Комиссия смотрит на живую аудиторию, эстетику профиля и возраст 18+.' },
+          { q: '5. Сколько времени займёт обработка заказов и общение с покупателями?', a: '0 минут. Оплату, упаковку, доставку, возвраты и клиентскую поддержку полностью берёт на себя Coral Club.' },
+          { q: '6. Как и когда я получаю деньги? Что с налогами?', a: 'Амбассадор работает как независимый подрядчик: выплаты производятся ежемесячно по акту/инвойсу. Если вы не выставляете инвойс, комиссия не сгорает — она автоматически зачисляется на Coral Wallet как кредит на продукцию.' },
+          { q: '7. Что ещё кроме комиссии получают отобранные амбассадоры?', a: 'В зависимости от рынка отобранные амбассадоры могут получать Ambassador Welcome Kit, ранний доступ к новинкам, закрытые мастер-классы, приглашения на ивенты Coral Vibe и участие в челленджах с призами.' }
+        ],
+
+        joinEyebrow: '5 ПРОСТЫХ ШАГОВ',
+        joinTitle: 'Как стать амбассадором <span class="chrome-text">LIŪMI × Coral Club</span>',
+        steps: [
+          { num: '01', title: '15-минутная видеовстреча', text: 'Разбираем составы LIŪMI и условия под ваш регион.' },
+          { num: '02', title: 'Бесплатная регистрация', text: '2 минуты, 0 €, без обязательной закупки.' },
+          { num: '03', title: 'Подача заявки', text: 'Помогаем оформить профиль под требования комиссии.' },
+          { num: '04', title: 'Одобрение комиссией', text: 'Получаете статус, кабинет и личную ссылку.' },
+          { num: '05', title: 'Запуск рекомендаций', text: 'Передаём готовые материалы и схемы ухода LIŪMI.' }
+        ],
+        curatorPrefix: 'Куратор программы: ',
+        ctaTitle: 'Готовы обсудить участие и условия для вашего региона?',
+        ctaSub: 'Назначьте короткую 15-минутную видеовстречу — разберём составы LIŪMI, покажем математику и поможем корректно подать заявку в комиссию бренда.',
+        ctaPrimary: 'Записаться на 15-минутную видеовстречу',
+        ctaCopy: 'Скопировать сообщение «АМБАССАДОР»',
+        copyMsgText: (name) => `Здравствуйте, ${name}! АМБАССАДОР — хочу обсудить участие в программе LIŪMI × Coral Ambassadors на 15-минутной видеовстрече.`,
+        toastCopied: 'Сообщение скопировано — отправьте его куратору!',
+        regEu: 'Европа и Украина:',
+        regUs: 'США и Канада:',
+        footerNote: 'Пилотная фаза программы Coral Ambassadors (участие с 18 лет, индивидуальный отбор комиссией бренда). Амбассадоры действуют как независимые подрядчики. Все приведённые финансовые расчёты являются ориентировочными и не гарантируют доход. Косметика LIŪMI не является лекарственным средством.'
+      },
+
+      ua: {
+        pageTitle: 'LIŪMI × Coral Ambassadors — Офіційна партнерська програма',
+        navProduct: 'Продукт', navScience: 'Наука', navProfit: 'Вигода', navRisks: 'Ризики', navStart: 'Старт',
+        heroEyebrow: 'Офіційна програма Coral Ambassadors • Запуск LIŪMI (Республіка Корея)',
+        heroTitle: 'Рекомендуйте корейську космецевтику <span class="chrome-text">LIŪMI</span> — і отримуйте до 20% з кожного замовлення без вкладень та складу',
+        heroSub: 'Офіційне партнерство з брендом для косметологів, естетистів і beauty/wellness-блогерів. Клієнти отримують знижку −20% та доставку від бренду, а ви — дохід із перших і повторних покупок протягом 12 місяців.',
+        heroKpi1: '0 € за вхід і без складу',
+        heroKpi2: '20% перші 3 міс. → 10% далі',
+        heroKpi3: '−20% клубна знижка клієнтам',
+        heroCtaCalc: 'Розрахувати свій дохід',
+        heroCtaVideo: '▶ Дивитися фільм LIŪMI зі звуком',
+
+        benEyebrow: 'ФОРМАТ ПАРТНЕРСТВА',
+        benTitle: 'Вигода, створена під <span class="chrome-text">ваш формат роботи</span>',
+        benSub: 'Перемкніть роль і порівняйте класичну модель із офіційним амбасадорством LIŪMI.',
+        tabCosm: 'Я косметолог / естетист',
+        tabBlog: 'Я beauty / wellness-блогер',
+        compare: {
+          cosm: {
+            h1: 'Критерій', h2: 'Звичайна полиця в кабінеті', h3: 'Coral Ambassadors (LIŪMI)',
+            rows: [
+              ['Стартові вкладення', '1 500–5 000 € заморожених коштів', '0 €'],
+              ['Ризик прострочення і неліквіду', 'На вас', '0 € — склад і логістика на бренді'],
+              ['Клієнт поїхав в іншу країну / місто', 'Ви втратили дохід', 'Замовляє в Україні, ЄС або США — комісія ваша'],
+              ['Час на видачу, оплату, посилки', 'Ваш час', '0 хвилин — просто даєте особисте посилання'],
+              ['Повторна покупка через 2–3 місяці', 'Лише якщо повернеться в кабінет', 'Автоматично онлайн — 12 місяців із 1-го замовлення']
+            ]
+          },
+          blog: {
+            h1: 'Критерій', h2: 'Разова рекламна інтеграція', h3: 'Довгострокове амбасадорство LIŪMI',
+            rows: [
+              ['Оплата', 'Один раз за сторіс і забули', '20% перші 3 міс., далі 10% з усіх повторних покупок (12 міс.)'],
+              ['Користь для підписників', 'Звичайна реклама', 'Реальна клубна знижка −20% за вашим посиланням'],
+              ['Вимоги до охоплень', 'Потрібні сотні тисяч', 'Не потрібні мільйони — цінуються довіра та жива аудиторія (18+)'],
+              ['Бонуси від бренду', 'Немає', 'Можливі Welcome Kit, ранній доступ до новинок, гайди та івенти Coral Vibe']
+            ]
+          }
+        },
+
+        h3Eyebrow: 'WATER INTELLIGENCE™ • КОРЕЙСЬКА ІНЖЕНЕРІЯ',
+        h3Title: 'Система зволоження <span class="chrome-text">H³ Hydration System</span>',
+        h3Quote: '«Зволоженість — це не відчуття. Це фундаментальний стан шкіри. Більшість засобів просто додають воду зверху. LIŪMI активує власні механізми шкіри керувати вологою — Water Intelligence™.»',
+        h3Levels: [
+          {
+            code: 'H¹', name: 'Hydro Capture — Притягування вологи',
+            desc: 'Фіксація води в корнеоцитах через натуральний зволожувальний фактор (NMF). Миттєве та глибоке насичення рогового шару без липкості.',
+            actives: ['Гіалуронова кислота', 'Бета-глюкан', 'Пантенол', 'Морські полісахариди']
+          },
+          {
+            code: 'H²', name: 'Hydro Retention — Утримання вологи',
+            desc: 'Зміцнення ліпідного бар’єру та виражене зниження трансепідермальної втрати води (TEWL) для щільної, еластичної шкіри.',
+            actives: ['Пентацераміди (5 видів)', 'Сквалан', 'Фітосфінгозин', 'Холестерин']
+          },
+          {
+            code: 'H³', name: 'Hydro Protection — Захист і стійкість',
+            desc: 'Стабільний баланс під навантаженням сухого повітря, УФ та перепадів температур — клітинна адаптація та антивікова підтримка.',
+            actives: ['Ектоїн', 'Pseudoalteromonas antarctica NF3', 'Ніацинамід', 'Постбіотики', '15 пептидів', 'Морські водорості']
+          }
+        ],
+        h3ActivesLabel: 'Ключові компоненти рівня:',
+        cleanCallout: '4 кроки замість 10 — корейська інженерія формул (Clean Beauty: без парабенів, сульфатів і мінеральних олій)',
+
+        colEyebrow: 'КОЛЕКЦІЯ LIŪMI • ЗРОБЛЕНО В РЕСПУБЛІЦІ КОРЕЯ',
+        colTitle: '6 інтелектуальних формул <span class="chrome-text">у 4 кроках догляду</span>',
+        colSub: 'Оберіть тип шкіри або перегляньте всю колекцію з точними клубними цінами (−20% для ваших клієнтів).',
+        filters: [
+          { id: 'all', label: 'Усі 6 засобів' },
+          { id: 'dry', label: 'Суха та вікова шкіра' },
+          { id: 'combo', label: 'Комбінована та жирна шкіра' },
+          { id: 'sets', label: 'Готові набори' }
+        ],
+        clubPriceLabel: 'Клубна (−20%)',
+        products: [
+          { sku: '5801', short: 'PURIFYING GEL', name: 'Purifying Gel Cleanser', vol: '120 ml', step: 'Крок 1 · Очищення', hit: '', tags: ['all', 'dry', 'combo'], actives: 'Ектоїн, церамід NP, фітосфінгозин, сквалан, ніацинамід, папаїн, м’яка гліколева кислота.', skin: 'Для всіх типів шкіри', club: '1 200 ₴ / ~30 €', retail: '1 500 ₴' },
+          { sku: '5802', short: 'HYDRA-INFUSION', name: 'Hydra-Infusion Toner', vol: '150 ml', step: 'Крок 2 · Тонізування', hit: '', tags: ['all', 'dry', 'combo'], actives: 'PDRN (Sodium DNA), постбіотики (Lactobacillus / Lactococcus Ferment), гіалуронова кислота, пантенол, бета-глюкан, алантоїн.', skin: 'Для всіх типів шкіри', club: '1 560 ₴ / ~35 €', retail: '1 950 ₴' },
+          { sku: '5803', short: 'BALANCING SERUM', name: 'Balancing Repair Serum', vol: '30 ml', step: 'Крок 3 · Баланс', hit: '', tags: ['all', 'combo'], actives: 'Бар’єрний і себорегулювальний комплекс, рівний тон та баланс для комбінованої й жирної шкіри.', skin: 'Комбінована та жирна шкіра', club: '1 960 ₴ / ~49 €', retail: '2 450 ₴' },
+          { sku: '5805', short: 'CONTOUR SERUM', name: 'Contour Serum', vol: '30 ml', step: 'Крок 3 · Ліфтинг', hit: 'ХІТ ЛІНІЙКИ', tags: ['all', 'dry', 'combo'], actives: 'Мікроголки-спікули з прісноводної губки, 15 пептидів (Acetyl Tetrapeptide-5, Dipeptide-2), бакучіол, морські водорості. Ввечері 2–3 рази на тиждень.', skin: 'Антивіковий ліфтинг', club: '2 480 ₴ / ~55 €', retail: '3 100 ₴' },
+          { sku: '5804', short: 'HYDRA-BARRIER', name: 'Hydra-Barrier Gel Cream', vol: '50 ml', step: 'Крок 4 · Крем-гель', hit: '', tags: ['all', 'combo'], actives: 'Екзосоми центелли азіатської, пентацераміди (5 видів церамідів), ектоїн, ніацинамід, аденозин.', skin: 'Комбінована та жирна шкіра', club: '2 200 ₴ / ~52 €', retail: '2 750 ₴' },
+          { sku: '5806', short: 'DEEP RENEWAL', name: 'Deep Renewal Cream', vol: '50 ml', step: 'Крок 4 · Живлення', hit: '', tags: ['all', 'dry'], actives: 'PDRN, подвійний колаген, пептиди, цераміди, холестерин.', skin: 'Нормальна, суха та вікова шкіра', club: '2 320 ₴ / ~56 €', retail: '2 900 ₴' }
+        ],
+        sets: [
+          { name: 'Комфорт Аква', price: '4 760 ₴' },
+          { name: 'Баланс Аква', price: '6 560 ₴' },
+          { name: 'Архітектура Аква', price: '7 080 ₴' },
+          { name: 'Повна колекція', price: '10 880 ₴' }
+        ],
+        btnCatalog: 'Офіційний каталог LIŪMI ↗',
+        btnPdf: 'Офіційна PDF-презентація ↗',
+
+        sciEyebrow: 'ДОКАЗОВА БАЗА • PUBMED / NIH',
+        sciTitle: 'Наукова база компонентів: <span class="chrome-text">перевіряйте на PubMed</span>, а не вірте на слово',
+        sciSub: 'За кожною ключовою молекулою LIŪMI стоять рецензовані клінічні та біохімічні дослідження. Кожне посилання веде напряму на Національну медичну бібліотеку США (PubMed / NIH).',
+        sciBtn: 'Відкрити дослідження на PubMed ↗',
+        studies: [
+          { mol: 'PDRN (Полідезоксирибонуклеотид)', title: 'Регенерація матриксу та захист від фотостаріння', text: 'Активація аденозинових A2A-рецепторів, регенерація позаклітинного матриксу, захист від УФ-індукованого старіння та зміцнення бар’єру шкіри.', meta: 'Int J Mol Sci, 2025 (Seoul, Korea) • PMID: 41516097', links: [{ label: 'PubMed (41516097) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/41516097/' }] },
+          { mol: 'Бакучіол vs Ретинол (РКД)', title: 'Співставний із ретинолом ефект без подразнення', text: 'Подвійне сліпе рандомізоване 12-тижневе клінічне дослідження (n=44): співставне з ретинолом скорочення площі зморщок і гіперпігментації без лущення та печіння.', meta: 'Dhaliwal et al., Br J Dermatol, 2019 (UC Davis, USA) • PMID: 29947134', links: [{ label: 'PubMed (29947134) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/29947134/' }] },
+          { mol: 'Ектоїн (in vivo)', title: 'Клітинний захист і тривале утримання вологи', text: 'Рандомізоване плацебо-контрольоване дослідження in vivo: підтверджений клітинний захист, тривале утримання вологи та антивіковий ефект.', meta: 'Heinrich, Garbe, Tronnier, Skin Pharmacol Physiol, 2007 (Germany) • PMID: 17519560', links: [{ label: 'PubMed (17519560) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/17519560/' }] },
+          { mol: 'Мікроголки-спікули', title: 'Безін’єкційна трансдермальна доставка активів', text: 'Мікроспікули прісноводної губки підсилюють проникнення активних молекул крізь роговий шар і підвищують еластичність шкіри без подразнення.', meta: 'Tansathien et al., Biol Pharm Bull, 2019 • PMID: 31257296', links: [{ label: 'PubMed (31257296) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/31257296/' }] },
+          { mol: 'Сигнальні пептиди', title: 'Профілактика клітинного старіння та синтез колагену', text: 'Сучасний огляд механізмів дії косметичних пептидів у профілактиці клітинного старіння шкіри та підтримці синтезу колагену.', meta: 'Biomolecules, 2025 • PMID: 39858482', links: [{ label: 'PubMed (39858482) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/39858482/' }] },
+          { mol: 'Центелла + Цераміди', title: 'Захист кератиноцитів і зниження втрати вологи (TEWL)', text: 'Мадекасосид центелли азіатської та комплекс церамідів захищають кератиноцити від УФ-пошкоджень, підтримують синтез колагену і знижують TEWL.', meta: 'Tissue Barriers, 2026 (40667819) & J Cosmet Dermatol, 2025 (40099382)', links: [{ label: 'PubMed (40667819) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/40667819/' }, { label: 'PubMed (40099382) ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/40099382/' }] }
+        ],
+
+        filmEyebrow: 'ІМІДЖЕВИЙ ФІЛЬМ І НАДІЙНІСТЬ БРЕНДУ',
+        filmTitle: 'Естетика <span class="chrome-text">LIŪMI</span> та 28 років репутації Coral Club',
+        filmFallback: 'Відкрити фільм на YouTube ↗',
+        trust: [
+          { num: '28 років', label: 'На світовому ринку (старт у Торонто)' },
+          { num: '30+ країн', label: 'Пряма доставка (Україна, ЄС, США)' },
+          { num: 'GMP / ISO', label: 'Міжнародні стандарти GMP, HACCP, ISO' },
+          { num: 'USA SAB', label: 'Науково-консультативна рада у США' }
+        ],
+
+        calcEyebrow: 'AMBASSADORS 2.0 • МАТЕМАТИКА ДОХОДУ',
+        calcTitle: 'Нові + Повторні замовлення = <span class="chrome-text">ваш дохід</span>',
+        calcSub: 'Прозорий розрахунок на базі офіційних умов кампанії Ambassadors 2.0 (для заявок до 28 лютого 2027).',
+        timeline: [
+          { title: '1–3 повні місяці: 20%', text: 'Промо-ставка для заявок до 28.02.2027 (напр.: схвалили в листопаді → груд, січ, лют по 20%).', hl: true },
+          { title: 'З 4-го місяця: 10%', text: 'Постійна ставка амбасадора або перехід у статус Дистриб’ютора за бажанням.', hl: false },
+          { title: '12 місяців закріплення', text: 'Комісія нараховується з усіх повторних замовлень клієнта протягом року з 1-го замовлення.', hl: false }
+        ],
+        presets: [
+          { id: 'micro', label: 'Мікро-блог (10/міс)', clients: 10, check: 164 },
+          { id: 'cosm', label: 'Косметолог (15/міс)', clients: 15, check: 164 },
+          { id: 'studio', label: 'Студія / блог (35/міс)', clients: 35, check: 180 }
+        ],
+        slClients: 'Нових клієнтів на місяць',
+        slCheck: 'Середній чек першого замовлення LIŪMI',
+        slRepeat: 'Частка клієнтів із повторними замовленнями',
+        kpiM3Label: 'Місяць 3 (промо 20%)',
+        kpiM6Label: 'Місяць 6 (10% + база)',
+        kpiSum6Label: 'Накопичений підсумок за 6 міс.',
+        kpiSum12Label: 'Накопичений підсумок за 12 міс.',
+        breakFmt: (n, r) => `Нові: ${n} + Повторні: ${r}`,
+        ecoHtml: '<strong>Чому повторні покупки ростуть самі:</strong> коли клієнт бачить результат на шкірі від LIŪMI, він органічно підключає внутрішні флагмани бренду — рідкий морський колаген <strong>Promarine Collagen Peptides</strong> та мінеральну композицію <strong>Coral-Mine</strong>. Повторні покупки йдуть на автопілоті, а комісія нараховується без додаткових зусиль.',
+        calcDisclaimer: 'Наведені розрахунки є ілюстративним прикладом математики програми і не є обіцянкою гарантованого чи типового доходу.',
+
+        riskEyebrow: 'КОМПЛАЄНС І СЕРВІС',
+        riskTitle: 'Зручність для клієнтів та <span class="chrome-text">0 репутаційних ризиків</span>',
+        clientColTitle: 'Чому ваші клієнти та підписники скажуть дякую',
+        clientList: [
+          'Офіційна клубна знижка <strong>−20%</strong> одразу під час реєстрації за вашим посиланням.',
+          '<strong>100% оригінал</strong> напряму зі складу Coral Club (без підробок із маркетплейсів).',
+          'Швидка доставка по Україні, країнах Європи та Північної Америки.',
+          'Зрозуміла 4-крокова система — клієнт не плутається у 10 баночках.'
+        ],
+        riskColTitle: '0 репутаційних ризиків: прозорі правила програми',
+        riskList: [
+          '<strong>Партнерство з брендом, а не рекрутинг</strong> — ви нікого не кличете в мережевий бізнес.',
+          '<strong>Індивідуальний відбір комісією</strong> — у програму потрапляють не всі; це зберігає статус.',
+          '<strong>Чесне маркування реклами</strong> (<code>#ad</code> / <code>#ambassador</code> / <code>WERBUNG</code>) і схвалені матеріали бренду.',
+          '<strong>Жодних медичних обіцянок</strong> («лікування хвороб») і жодних обіцянок гарантованого доходу.',
+          '<strong>Прозорі виплати щомісяця</strong> за актом/інвойсом (як незалежний підрядник) або зарахуванням на <strong>Coral Wallet</strong>.'
+        ],
+
+        faqEyebrow: 'ЧЕСНІ ВІДПОВІДІ',
+        faqTitle: 'Часті запитання <span class="chrome-text">перед стартом</span>',
+        faqs: [
+          { q: '1. Це мережевий маркетинг (MLM)? Чи не постраждає моя репутація?', a: 'Ні. Coral Ambassadors — офіційна партнерська програма бренду. Ви не будуєте структуру і нікого не рекрутуєте в мережевий бізнес. Ви просто рекомендуєте корейський догляд LIŪMI за особистим посиланням, як у партнерській програмі будь-якого світового косметичного бренду.' },
+          { q: '2. Я косметолог, у мене на полиці націнка 35–40%. Навіщо мені 10–20%?', a: 'На полиці ви заморожуєте 1 500–5 000 € у закупівлі, несете ризик термінів придатності й продаєте лише в кабінеті. Тут 0 € вкладень і без складу: клієнт сам оформлює доставку в Україні, ЄС або США зі знижкою −20%, а ви отримуєте 20% перші 3 місяці та 10% далі з усіх повторних замовлень протягом 12 місяців.' },
+          { q: '3. А раптом якість виявиться слабкою і клієнти будуть незадоволені?', a: 'LIŪMI створено в Республіці Корея за стандартами Clean Beauty із доказовими активами (PDRN, бакучіол, ектоїн, спікули, 15 пептидів, пентацераміди) — ви можете перевірити дослідження на PubMed просто вище. Бренду Coral Club 28 років, стандарти GMP, HACCP, ISO.' },
+          { q: '4. У мене невеликий блог (2–10 тис. підписників) — мене взагалі схвалять?', a: 'Так. Мільйонні охоплення не обов’язкові — у темі догляду за шкірою мікро- та нано-блоги часто показують найвищу конверсію завдяки довірі. Комісія дивиться на живу аудиторію, естетику профілю та вік 18+.' },
+          { q: '5. Скільки часу займе обробка замовлень і спілкування з покупцями?', a: '0 хвилин. Оплату, пакування, доставку, повернення та клієнтську підтримку повністю бере на себе Coral Club.' },
+          { q: '6. Як і коли я отримую гроші? Що з податками?', a: 'Амбасадор працює як незалежний підрядник: виплати здійснюються щомісяця за актом/інвойсом. Якщо ви не виставляєте інвойс, комісія не згорає — вона автоматично зараховується на Coral Wallet як кредит на продукцію.' },
+          { q: '7. Що ще крім комісії отримують відібрані амбасадори?', a: 'Залежно від ринку відібрані амбасадори можуть отримувати Ambassador Welcome Kit, ранній доступ до новинок, закриті майстер-класи, запрошення на івенти Coral Vibe та участь у челенджах із призами.' }
+        ],
+
+        joinEyebrow: '5 ПРОСТИХ КРОКІВ',
+        joinTitle: 'Як стати амбасадором <span class="chrome-text">LIŪMI × Coral Club</span>',
+        steps: [
+          { num: '01', title: '15-хвилинна відеозустріч', text: 'Розбираємо склади LIŪMI та умови під ваш регіон.' },
+          { num: '02', title: 'Безкоштовна реєстрація', text: '2 хвилини, 0 €, без обов’язкової закупівлі.' },
+          { num: '03', title: 'Подача заявки', text: 'Допомагаємо оформити профіль під вимоги комісії.' },
+          { num: '04', title: 'Схвалення комісією', text: 'Отримуєте статус, кабінет і особисте посилання.' },
+          { num: '05', title: 'Запуск рекомендацій', text: 'Передаємо готові матеріали та схеми догляду LIŪMI.' }
+        ],
+        curatorPrefix: 'Куратор програми: ',
+        ctaTitle: 'Готові обговорити участь і умови для вашого регіону?',
+        ctaSub: 'Призначте коротку 15-хвилинну відеозустріч — розберемо склади LIŪMI, покажемо математику й допоможемо коректно подати заявку до комісії бренду.',
+        ctaPrimary: 'Записатися на 15-хвилинну відеозустріч',
+        ctaCopy: 'Скопіювати повідомлення «АМБАСАДОР»',
+        copyMsgText: (name) => `Вітаю, ${name}! АМБАСАДОР — хочу обговорити участь у програмі LIŪMI × Coral Ambassadors на 15-хвилинній відеозустрічі.`,
+        toastCopied: 'Повідомлення скопійовано — надішліть його куратору!',
+        regEu: 'Європа та Україна:',
+        regUs: 'США та Канада:',
+        footerNote: 'Пілотна фаза програми Coral Ambassadors (участь із 18 років, індивідуальний відбір комісією бренду). Амбасадори діють як незалежні підрядники. Усі наведені фінансові розрахунки є орієнтовними та не гарантують дохід. Косметика LIŪMI не є лікарським засобом.'
+      }
+    };
+
+    /* ========================================================================
+       APP STATE
+       ======================================================================== */
+    let lang = 'ru';
+    let aud = 'cosm';
+    let h3Idx = 0;
+    let prodFilter = 'all';
+    let curr = 'EUR';
+    let openFaq = {};
+
+    /* ========================================================================
+       TOAST & CLIPBOARD (iFrame-safe)
+       ======================================================================== */
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function copyText(text, toastMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast(toastMsg);
+    }
+
+    /* ========================================================================
+       RENDER FUNCTIONS
+       ======================================================================== */
+    function renderCompare() {
+      const data = I18N[lang].compare[aud];
+      document.getElementById('compareTable').innerHTML = `
+        <thead>
+          <tr>
+            <th>${data.h1}</th>
+            <th>${data.h2}</th>
+            <th class="col-win">${data.h3}</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${data.rows.map(r => `
+            <tr>
+              <td class="col-metric">${r[0]}</td>
+              <td class="col-old">${r[1]}</td>
+              <td class="col-win">${r[2]}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      `;
+    }
+
+    function renderH3() {
+      const t = I18N[lang];
+      document.getElementById('h3Tabs').innerHTML = t.h3Levels.map((lvl, i) => `
+        <button type="button" class="h3-tab-btn ${i === h3Idx ? 'active' : ''}" onclick="setH3(${i})">
+          <span class="h-code">${lvl.code}</span>
+          <span class="h-name">${lvl.name}</span>
+        </button>
+      `).join('');
+
+      const active = t.h3Levels[h3Idx];
+      document.getElementById('h3DetailCard').innerHTML = `
+        <div class="h3-detail">
+          <div>
+            <div class="eyebrow" style="margin-bottom: 10px;">${active.code}</div>
+            <h3 style="font-size: 1.85rem; margin-bottom: 12px;">${active.name}</h3>
+            <p style="color: var(--text-soft);">${active.desc}</p>
+          </div>
+          <div>
+            <div style="font-size: 0.86rem; color: var(--ice-cyan); font-weight: 700;">${t.h3ActivesLabel}</div>
+            <div class="h3-actives">
+              ${active.actives.map(a => `<span class="active-pill">${a}</span>`).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    window.setH3 = function(i) {
+      h3Idx = i;
+      renderH3();
+    };
+
+    function renderProducts() {
+      const t = I18N[lang];
+      document.getElementById('productFilterBar').innerHTML = t.filters.map(f => `
+        <button type="button" class="filter-btn ${f.id === prodFilter ? 'active' : ''}" onclick="setProdFilter('${f.id}')">${f.label}</button>
+      `).join('');
+
+      const grid = document.getElementById('productsGrid');
+      const setsBar = document.getElementById('setsBar');
+
+      if (prodFilter === 'sets') {
+        grid.style.display = 'none';
+      } else {
+        grid.style.display = 'grid';
+        const list = t.products.filter(p => p.tags.includes(prodFilter));
+        grid.innerHTML = list.map(p => `
+          <article class="glass-card product-card">
+            <div class="bottle-stage">
+              <span class="step-badge">${p.step}</span>
+              ${p.hit ? `<span class="hit-badge">${p.hit}</span>` : ''}
+              ${renderBottleSVG(p.sku, p.short, p.vol)}
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span>#${p.sku}</span>
+                <span>${p.vol}</span>
+              </div>
+              <h3 class="product-title">${p.name}</h3>
+              <p class="product-actives">${p.actives}</p>
+              <div class="product-skin">${p.skin}</div>
+              <div class="product-price">
+                <div>
+                  <div style="font-size: 0.72rem; color: var(--text-muted);">${t.clubPriceLabel}</div>
+                  <div class="price-club">${p.club}</div>
+                </div>
+                <div class="price-retail">${p.retail}</div>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      setsBar.innerHTML = t.sets.map(s => `
+        <div class="set-pill-card">
+          <h4>${s.name}</h4>
+          <div class="set-price">${s.price}</div>
+        </div>
+      `).join('');
+    }
+
+    window.setProdFilter = function(f) {
+      prodFilter = f;
+      renderProducts();
+    };
+
+    function renderScience() {
+      const t = I18N[lang];
+      document.getElementById('scienceGrid').innerHTML = t.studies.map(s => `
+        <article class="glass-card science-card">
+          <div>
+            <span class="mol-badge">${s.mol}</span>
+            <h3>${s.title}</h3>
+            <p>${s.text}</p>
+          </div>
+          <div>
+            <div class="science-meta" style="margin-bottom: 12px;">${s.meta}</div>
+            <div class="pubmed-links">
+              ${s.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="btn btn-glass" style="min-height: 42px; padding: 8px 16px; font-size: 0.84rem;">${l.label}</a>`).join('')}
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderCalculator() {
+      const t = I18N[lang];
+      const N = Number(document.getElementById('slClients').value);
+      const checkEur = Number(document.getElementById('slCheck').value);
+      const repPct = Number(document.getElementById('slRepeat').value);
+      const repCheckEur = 110; // ~4 840 ₴ average repeat order
+
+      const fmtP = (e) => curr === 'EUR' ? `${Math.round(e).toLocaleString('ru-RU')} €` : `${Math.round(e * EUR_TO_UAH).toLocaleString('ru-RU')} ₴`;
+      const fmtS = (e) => curr === 'EUR' ? `(${Math.round(e * EUR_TO_UAH).toLocaleString('ru-RU')} ₴)` : `(${Math.round(e).toLocaleString('ru-RU')} €)`;
+
+      document.getElementById('outClients').textContent = N;
+      document.getElementById('outCheck').textContent = fmtP(checkEur);
+      document.getElementById('outRepeat').textContent = `${repPct}%`;
+
+      document.querySelectorAll('.preset-btn').forEach(btn => {
+        btn.classList.toggle('active', Number(btn.dataset.c) === N && Number(btn.dataset.k) === checkEur);
+      });
+
+      let m3 = { n: 0, r: 0 }, m6 = { n: 0, r: 0 };
+      let sumN6 = 0, sumR6 = 0, sumN12 = 0, sumR12 = 0;
+
+      for (let m = 1; m <= 12; m++) {
+        const rate = m <= 3 ? 0.20 : 0.10;
+        const newInc = N * checkEur * rate;
+        const repOrders = Math.round((m - 1) * N * (repPct / 100));
+        const repInc = repOrders * repCheckEur * rate;
+
+        if (m === 3) m3 = { n: newInc, r: repInc };
+        if (m === 6) m6 = { n: newInc, r: repInc };
+        if (m <= 6) { sumN6 += newInc; sumR6 += repInc; }
+        sumN12 += newInc; sumR12 += repInc;
+      }
+
+      document.getElementById('kpiM3').textContent = fmtP(m3.n + m3.r);
+      document.getElementById('kpiM3Alt').textContent = fmtS(m3.n + m3.r);
+      document.getElementById('kpiM3Break').textContent = t.breakFmt(fmtP(m3.n), fmtP(m3.r));
+
+      document.getElementById('kpiM6').textContent = fmtP(m6.n + m6.r);
+      document.getElementById('kpiM6Alt').textContent = fmtS(m6.n + m6.r);
+      document.getElementById('kpiM6Break').textContent = t.breakFmt(fmtP(m6.n), fmtP(m6.r));
+
+      document.getElementById('kpiSum6').textContent = fmtP(sumN6 + sumR6);
+      document.getElementById('kpiSum6Alt').textContent = fmtS(sumN6 + sumR6);
+      document.getElementById('kpiSum6Break').textContent = t.breakFmt(fmtP(sumN6), fmtP(sumR6));
+
+      document.getElementById('kpiSum12').textContent = fmtP(sumN12 + sumR12);
+      document.getElementById('kpiSum12Alt').textContent = fmtS(sumN12 + sumR12);
+      document.getElementById('kpiSum12Break').textContent = t.breakFmt(fmtP(sumN12), fmtP(sumR12));
+    }
+
+    function renderAll() {
+      const t = I18N[lang];
+      document.documentElement.lang = lang === 'ua' ? 'uk' : 'ru';
+      document.title = t.pageTitle;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (typeof t[key] === 'string') el.innerHTML = t[key];
+      });
+
+      document.getElementById('trustStrip').innerHTML = t.trust.map(item => `
+        <div class="glass-card trust-item">
+          <div class="trust-num">${item.num}</div>
+          <div class="trust-label">${item.label}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('promoTimeline').innerHTML = t.timeline.map(s => `
+        <div class="timeline-step ${s.hl ? 'highlight' : ''}">
+          <strong>${s.title}</strong>
+          <span style="font-size: 0.88rem; color: var(--text-soft);">${s.text}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('calcPresets').innerHTML = t.presets.map(p => `
+        <button type="button" class="preset-btn" data-c="${p.clients}" data-k="${p.check}">${p.label}</button>
+      `).join('');
+
+      document.getElementById('ecosystemCallout').innerHTML = t.ecoHtml;
+      document.getElementById('clientColList').innerHTML = t.clientList.map(i => `<li>${i}</li>`).join('');
+      document.getElementById('riskColList').innerHTML = t.riskList.map(i => `<li>${i}</li>`).join('');
+
+      document.getElementById('faqContainer').innerHTML = t.faqs.map((f, idx) => `
+        <div class="faq-item ${openFaq[idx] ? 'open' : ''}" id="faq-${idx}">
+          <button type="button" class="faq-trigger" onclick="toggleFaq(${idx})">
+            <span>${f.q}</span>
+            <span class="faq-plus">${openFaq[idx] ? '−' : '+'}</span>
+          </button>
+          <div class="faq-body">${f.a}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('stepsGrid').innerHTML = t.steps.map(s => `
+        <div class="glass-card step-card">
+          <div class="step-num">${s.num}</div>
+          <h4>${s.title}</h4>
+          <p>${s.text}</p>
+        </div>
+      `).join('');
+
+      // Curator & CTA personalization
+      document.getElementById('curatorBadge').textContent = `${t.curatorPrefix}${PARTNER.name}`;
+      const primaryLink = document.getElementById('primaryCtaLink');
+      if (PARTNER.tg) {
+        primaryLink.href = PARTNER.tg;
+        primaryLink.target = '_blank';
+        primaryLink.rel = 'noopener noreferrer';
+      } else if (PARTNER.ref) { 
+        primaryLink.href = PARTNER.ref;
+        primaryLink.target = '_blank';
+        primaryLink.rel = 'noopener noreferrer';
+      } else {
+        primaryLink.href = 'https://start.coral.club/ambassadors';
+        primaryLink.target = '_blank';
+        primaryLink.rel = 'noopener noreferrer';
+      }
+
+      renderCompare();
+      renderH3();
+      renderProducts();
+      renderScience();
+      renderCalculator();
+    }
+
+    window.toggleFaq = function(idx) {
+      openFaq[idx] = !openFaq[idx];
+      const item = document.getElementById(`faq-${idx}`);
+      if (item) {
+        item.classList.toggle('open', openFaq[idx]);
+        item.querySelector('.faq-plus').textContent = openFaq[idx] ? '−' : '+';
+      }
+    };
+
+    /* ========================================================================
+       EVENTS
+       ======================================================================== */
+    document.getElementById('btnRu').addEventListener('click', () => {
+      lang = 'ru';
+      document.getElementById('btnRu').classList.add('active');
+      document.getElementById('btnUa').classList.remove('active');
+      renderAll();
+    });
+    document.getElementById('btnUa').addEventListener('click', () => {
+      lang = 'ua';
+      document.getElementById('btnUa').classList.add('active');
+      document.getElementById('btnRu').classList.remove('active');
+      renderAll();
+    });
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileDrawer').classList.toggle('open');
+    });
+    document.querySelectorAll('#mobileDrawer a').forEach(a => {
+      a.addEventListener('click', () => document.getElementById('mobileDrawer').classList.remove('open'));
+    });
+
+    document.querySelectorAll('[data-aud]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-aud]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        aud = btn.dataset.aud;
+        renderCompare();
+      });
+    });
+
+    document.getElementById('currEur').addEventListener('click', () => {
+      curr = 'EUR';
+      document.getElementById('currEur').classList.add('active');
+      document.getElementById('currUah').classList.remove('active');
+      renderCalculator();
+    });
+    document.getElementById('currUah').addEventListener('click', () => {
+      curr = 'UAH';
+      document.getElementById('currUah').classList.add('active');
+      document.getElementById('currEur').classList.remove('active');
+      renderCalculator();
+    });
+
+    ['slClients', 'slCheck', 'slRepeat'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderCalculator);
+    });
+
+    document.addEventListener('click', (e) => {
+      const pBtn = e.target.closest('.preset-btn');
+      if (pBtn) {
+        document.getElementById('slClients').value = pBtn.dataset.c;
+        document.getElementById('slCheck').value = pBtn.dataset.k;
+        renderCalculator();
+      }
+    });
+
+    document.getElementById('copyAmbassadorBtn').addEventListener('click', () => {
+      const t = I18N[lang];
+      copyText(t.copyMsgText(PARTNER.name), t.toastCopied);
+    });
+
+    // Video Lightbox Modal
+    const videoModal = document.getElementById('videoModal');
+    const modalFrame = document.getElementById('modalVideoFrame');
+    document.getElementById('openVideoModalBtn').addEventListener('click', () => {
+      modalFrame.src = 'https://www.youtube.com/embed/5ySOK09PVwc?autoplay=1&rel=0';
+      videoModal.classList.add('open');
+    });
+    function closeVideoModal() {
+      videoModal.classList.remove('open');
+      modalFrame.src = '';
+    }
+    document.getElementById('closeVideoModalBtn').addEventListener('click', closeVideoModal);
+    videoModal.addEventListener('click', (e) => { if (e.target === videoModal) closeVideoModal(); });
+
+    /* ========================================================================
+       SUBTLE ANIMATED WATER-DROPLET / CAUSTIC CANVAS FALLBACK
+       ======================================================================== */
+    function initRippleCanvas() {
+      const canvas = document.getElementById('heroRippleCanvas');
+      const ctx = canvas.getContext('2d');
+      let w, h;
+      const drops = Array.from({ length: 26 }, () => ({
+        x: Math.random(),
+        y: Math.random(),
+        r: 1 + Math.random() * 2.5,
+        vy: 0.00025 + Math.random() * 0.0005,
+        a: 0.15 + Math.random() * 0.45
+      }));
+
+      function resize() {
+        w = canvas.width = canvas.offsetWidth;
+        h = canvas.height = canvas.offsetHeight;
+      }
+      window.addEventListener('resize', resize);
+      resize();
+
+      function tick() {
+        ctx.clearRect(0, 0, w, h);
+        for (const d of drops) {
+          d.y -= d.vy;
+          if (d.y < -0.05) { d.y = 1.05; d.x = Math.random(); }
+          ctx.beginPath();
+          ctx.arc(d.x * w, d.y * h, d.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(123, 196, 255, ${d.a})`;
+          ctx.fill();
+        }
+        requestAnimationFrame(tick);
+      }
+      tick();
+    }
+
+    /* ========================================================================
+       SCROLL REVEAL & INIT
+       ======================================================================== */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    window.onload = function() {
+      try {
+        initRippleCanvas();
+        renderAll();
+      } catch (err) {
+        console.error('Initialization error:', err);
+      }
+    };
+  </script>
+</body>
+</html>
